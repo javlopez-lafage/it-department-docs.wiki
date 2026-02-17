@@ -1,13 +1,6 @@
-# Bienvenido al Wiki de Proyectos de TI
-
-![Logo Lab Lafage](https://www.lab-lafage.com/wp-content/uploads/2019/03/logo-lab-lafage.jpg)
-
-Este Wiki contiene guías rápidas, manuales de usuario y FAQs para todos los proyectos de TI.
-
-
 # 🏢 IT Department Docs
 
-![Banner](https://raw.githubusercontent.com/javlopez-lafage/it-department-docs/main/docs/assets/banner.png)
+![Banner](https://github.com/javlopez-lafage/it-department-docs/blob/main/BannerDocsLafage.png)
 
 Bienvenido al Wiki de documentación de proyectos de TI.  
 Este espacio contiene guías rápidas, manuales de usuario y FAQs.
