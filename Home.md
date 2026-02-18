@@ -10,6 +10,8 @@ Este espacio contiene guías rápidas, manuales de usuario y FAQs.
 - 🗄️ [Conexiones a bases de datos](Conexiones-a-bases-de-datos)
 - 🔄 [CI/CD y despliegues](CI-CD-y-despliegues)
 - 📱 [Manual de usuario - Reservas](Manual-de-usuario-Reservas)
+- 📝 [Guía de Commits](Guía-de-Commits)
+
 - ❓ [Preguntas frecuentes](Preguntas-frecuentes)
 
 > **Note:** Este **Repositorio** Se encuentra en proceso de construcción.
