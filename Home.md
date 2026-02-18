@@ -1,6 +1,6 @@
 # 🏢 IT Department Docs
 
-![Banner](https://github.com/javlopez-lafage/it-department-docs/blob/main/BannerDocsLafage.png)
+![Banner](https://github.com/javlopez-lafage/it-department-docs/blob/main/docs/assets/BannerDocsLafage.png)
 
 Bienvenido al Wiki de documentación de proyectos de TI.  
 Este espacio contiene guías rápidas, manuales de usuario y FAQs.
